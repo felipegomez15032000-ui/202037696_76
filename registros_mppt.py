@@ -50,4 +50,3 @@ def ejecutar_consulta():
 
 if __name__ == "__main__":
     ejecutar_consulta()
-    
